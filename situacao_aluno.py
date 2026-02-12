@@ -7,5 +7,4 @@ if nota < 4:
         print("Reprovado")
 
 if nota == 5:
-
         print("Recuperação")        
